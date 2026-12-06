@@ -4,48 +4,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Instagram Mini</title>
-
+<title>Instagram</title>
 <style>
 *{box-sizing:border-box}
-
-html,body{
+body{
  margin:0;
- padding:0;
- width:100%;
- height:100%;
- overflow:hidden;
  background:#fff;
+ color:#262626;
  font-family:Arial,sans-serif;
+ text-align:center;
 }
-
 header{
- height:34px;
  background:#833ab4;
  color:white;
- font-size:18px;
+ padding:7px 5px;
+ font-size:19px;
  font-weight:bold;
- display:flex;
- align-items:center;
- justify-content:center;
 }
-
-#home{
- text-align:center;
- padding:12px;
-}
-
+main{padding:8px}
 .logo{
  font-size:25px;
  font-weight:bold;
+ margin:8px 0 12px;
  color:#c13584;
- margin:10px 0 18px;
 }
-
 button{
  width:100%;
- padding:10px;
- margin:5px 0;
+ padding:9px;
+ margin:4px 0;
  border:0;
  border-radius:4px;
  background:#c13584;
@@ -53,53 +39,25 @@ button{
  font-size:15px;
  font-weight:bold;
 }
-
-#instagram{
- display:none;
- width:100%;
- height:calc(100% - 34px);
- border:0;
- margin:0;
- padding:0;
-}
-
-#instagram iframe{
- width:100%;
- height:100%;
- border:0;
- margin:0;
- padding:0;
-}
-
 </style>
 </head>
-
 <body>
 
-<header>Instagram Mini</header>
+<header>Instagram</header>
 
-<div id="home">
+<main>
  <div class="logo">Instagram</div>
 
  <button onclick="openInstagram()">OPEN INSTAGRAM</button>
  <button onclick="openLogin()">LOGIN</button>
-</div>
-
-<div id="instagram">
- <iframe id="igframe"></iframe>
-</div>
+</main>
 
 <script>
 function openInstagram(){
- document.getElementById("home").style.display="none";
- document.getElementById("instagram").style.display="block";
- document.getElementById("igframe").src="https://www.instagram.com/";
+ window.location.href="https://www.instagram.com/";
 }
-
 function openLogin(){
- document.getElementById("home").style.display="none";
- document.getElementById("instagram").style.display="block";
- document.getElementById("igframe").src="https://www.instagram.com/accounts/login/";
+ window.location.href="https://www.instagram.com/accounts/login/";
 }
 </script>
 
